@@ -1,0 +1,12 @@
+.Head{
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    position:bottom;
+    margin-top:200px;
+}
+.copy{
+    text-align: left;
+position:left;
+}

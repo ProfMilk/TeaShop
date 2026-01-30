@@ -1,0 +1,30 @@
+.gridCon{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.imgTeas1{
+    width:300px;
+    height:200px;
+    grid-area:img1;
+}
+.imgTeas2{
+    width:300px;
+    height:200px;
+    grid-area:img2;
+}
+.imgTeas3{
+    width:300px;
+    height:200px;
+    grid-area:img3;
+}
+.imgTeas4{
+    width:300px;
+    height:200px;
+    grid-area:img4;
+}
+.imgTeas5{
+    width:300px;
+    height:200px;
+    grid-area:img5;
+}
